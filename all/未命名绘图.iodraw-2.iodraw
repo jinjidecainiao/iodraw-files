@@ -33,11 +33,17 @@
         <mxCell id="Bg2jmsS_CMLzB7Bj_zkq-6" value="基于声场相似度的困难负样本构建" style="whiteSpace=wrap;html=1;rounded=0;" vertex="1" parent="1">
           <mxGeometry x="250" y="230" width="150" height="50" as="geometry" />
         </mxCell>
+        <mxCell id="Bg2jmsS_CMLzB7Bj_zkq-13" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="Bg2jmsS_CMLzB7Bj_zkq-8" target="Bg2jmsS_CMLzB7Bj_zkq-12">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
         <mxCell id="Bg2jmsS_CMLzB7Bj_zkq-8" value="基于接收功率的多峰辅助判别" style="whiteSpace=wrap;html=1;rounded=0;" vertex="1" parent="1">
           <mxGeometry x="470" y="230" width="150" height="50" as="geometry" />
         </mxCell>
-        <mxCell id="Bg2jmsS_CMLzB7Bj_zkq-10" value="" style="whiteSpace=wrap;html=1;rounded=0;" vertex="1" parent="1">
-          <mxGeometry x="265" y="320" width="155" height="50" as="geometry" />
+        <mxCell id="Bg2jmsS_CMLzB7Bj_zkq-10" value="提高距离特征可分性" style="whiteSpace=wrap;html=1;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="247.5" y="310" width="155" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="Bg2jmsS_CMLzB7Bj_zkq-12" value="基于接收功率的多峰辅助判别" style="whiteSpace=wrap;html=1;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="470" y="360" width="150" height="50" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
