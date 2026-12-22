@@ -51,7 +51,7 @@
         <mxCell id="Bg2jmsS_CMLzB7Bj_zkq-12" value="提高距离判决可靠性" style="whiteSpace=wrap;html=1;rounded=0;" vertex="1" parent="1">
           <mxGeometry x="470" y="310" width="150" height="50" as="geometry" />
         </mxCell>
-        <mxCell id="Bg2jmsS_CMLzB7Bj_zkq-14" value="改善声速剖面失配下的测距性能" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+        <mxCell id="Bg2jmsS_CMLzB7Bj_zkq-14" value="改善失配条件下的测距性能" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="347.5" y="410" width="175" height="40" as="geometry" />
         </mxCell>
       </root>
