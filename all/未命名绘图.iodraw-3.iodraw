@@ -10,11 +10,17 @@
         <mxCell id="D8qhrHPspWAnG76O86Qw-1" value="声速剖面失配" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
           <mxGeometry x="300" y="40" width="120" height="60" as="geometry" />
         </mxCell>
+        <mxCell id="D8qhrHPspWAnG76O86Qw-6" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="D8qhrHPspWAnG76O86Qw-2" target="D8qhrHPspWAnG76O86Qw-5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
         <mxCell id="D8qhrHPspWAnG76O86Qw-2" value="阵列倾斜失配" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
           <mxGeometry x="530" y="40" width="120" height="60" as="geometry" />
         </mxCell>
-        <mxCell id="D8qhrHPspWAnG76O86Qw-3" value="声速剖面失配" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+        <mxCell id="D8qhrHPspWAnG76O86Qw-3" value="模态传播特性变化" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
           <mxGeometry x="300" y="140" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="D8qhrHPspWAnG76O86Qw-5" value="阵列倾斜失配" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+          <mxGeometry x="530" y="180" width="120" height="60" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
